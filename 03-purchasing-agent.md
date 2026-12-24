@@ -8,6 +8,7 @@
 | **My role** | Discovery, architecture, evaluation, delivery |
 | **Status** | Live pilot since December 2026 |
 | **Stack** | Node.js, PostgreSQL, Claude API (text and vision), Poster POS API, Telegram, Railway |
+| **Runnable idea** | [purchasing-agent-demo](purchasing-agent-demo/), with an eval |
 
 ## Problem
 
@@ -69,6 +70,6 @@ WAPE is the total absolute error divided by total real usage. Bias near zero mea
 
 **What this does not prove.** One week and one café is a promising pilot, not a trend. Savings and waste reduction have not been measured yet.
 
-## What I would tell the next engineer
+## The part that is not code
 
-Staff will not fill in forms. They will answer one clear question in the chat they already use.
+Staff do not fill in forms, but they do answer one clear question in the chat they already use. The agent is built around that.

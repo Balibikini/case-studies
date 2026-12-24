@@ -75,6 +75,6 @@ The rule behind the table: **an extra minute of waiting is better than a double 
 
 **What this does not prove.** I did not time the evening reconciliation before the launch, so I make no claim about hours saved.
 
-## What I would tell the next engineer
+## If I did it again
 
-Write the failure table before the first line of code. Every row in it is a conversation with the owner about what they would rather have happen.
+I would write the failure table before the first line of code and go through it with the owner. Each row is a business decision, not a technical one.

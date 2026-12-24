@@ -1,0 +1,7 @@
+[
+  {"id": "oat_milk",       "name": "Oat milk",          "unit": "litre", "pack": 6,  "use_per_day": 8},
+  {"id": "coffee_beans",   "name": "Coffee beans",      "unit": "kg",    "pack": 1,  "use_per_day": 2.5},
+  {"id": "croissants",     "name": "Frozen croissants", "unit": "piece", "pack": 40, "use_per_day": 45},
+  {"id": "smoked_salmon",  "name": "Smoked salmon",     "unit": "kg",    "pack": 1,  "use_per_day": 1.2},
+  {"id": "takeaway_cups",  "name": "Takeaway cups",     "unit": "piece", "pack": 50, "use_per_day": 120}
+]

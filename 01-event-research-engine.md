@@ -75,6 +75,6 @@ lucky passes, and stores results through a separate insert-only role.
 **What this does not prove.** Moderators still rejected 39% of the engine's proposals in the week of 16 to 22 December. That is why a human
 stays in the loop, and it is the number I am working on. The full catalogue also has other sources, so its size is not this engine's result.
 
-## What I would tell the next engineer
+## Where the time went
 
-The extraction prompt was the easy part. Most of the work went into deciding what counts as proof, and into making it impossible for the system to skip that step.
+The extraction prompt was the easy part. Most of the work went into deciding what counts as proof, and into making that step impossible to skip.
